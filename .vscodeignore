@@ -8,3 +8,10 @@ tsconfig*.json
 esbuild.js
 **/*.map
 # media/ is intentionally NOT excluded — faaah.mp3 ships in the extension
+
+# Local tool settings and secrets must never ship in the package
+.claude/**
+CLAUDE.md
+.env
+.env.*
+**/*.pem
